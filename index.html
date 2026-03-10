@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Press+Start+2P&family=Tourney:ital,wght@0,100..900;1,100..900&family=VT323&display=swap" rel="stylesheet">
+    <title>API</title>
+</head>
+<body>
+    <section class="header">
+        <div class="header__banner">
+            <img src="img/banner.png" alt="">
+        </div>
+    </section>
+    <section class="api__body">
+        <div class="api__search">
+            <input id="searchInput" type="text" placeholder="Buscar serie o película...">
+            <button id="searchBtn">Search!</button>
+        </div>
+
+        <div id="results"></div>
+    </section>
+    
+    <script src="JS/api.js"></script>
+</body>
+</html>

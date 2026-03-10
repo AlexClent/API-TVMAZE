@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  background-color: #000000;
+}
+
+.header__banner {
+  height: 200px;
+  overflow: hidden;
+}
+.header__banner img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center 39%;
+     object-position: center 39%;
+}
+
+.api__body .api__search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+.api__body .api__search input {
+  padding: 8px;
+  font-size: 14px;
+  border: 5px solid #ff0000;
+  border-radius: 20px;
+  outline: none;
+}
+.api__body .api__search button {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 5px solid #ff0000;
+  background: none;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 16px;
+}
+.api__body .api__search button:hover {
+  color: rgb(236, 236, 8);
+}
+.api__body #results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+.api__body .show-card {
+  color: #ffffff;
+  background-color: #808080;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.api__body .show-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+}
+.api__body .show-card img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.api__body .show-card:hover img {
+  transform: scale(1.05);
+}
+.api__body .show-card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #000000;
+  font-family: Bebas Neue;
+}
+.api__body .show-card p {
+  color: #000000;
+  font-size: 13px;
+  line-height: 1.4;
+  font-family: Bebas Neue;
+  display: -webkit-box;
+  -webkit-line-clamp: 15;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}/*# sourceMappingURL=style.css.map */
